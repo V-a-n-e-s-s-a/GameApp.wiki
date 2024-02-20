@@ -1,6 +1,8 @@
 # Design Document
 
-Group work: file:///Users/Vane/Downloads/Exercise%203_%20Design%20Document.pdf 
+Group work: 
+
+file:///Users/Vane/Downloads/Exercise%203_%20Design%20Document.pdf 
 
 Vanessa
   * Concept Summary
