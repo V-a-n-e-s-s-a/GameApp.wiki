@@ -10,9 +10,11 @@ Vanessa
   * Interface Mockups
   * Design - Use Case Diagram
   * Design - Detailed Design
+
 Noor
   * Related Work
   * Frameworks/Services/Cloud/Backends
   * Testing
+
 Kunal
   * Dependencies
