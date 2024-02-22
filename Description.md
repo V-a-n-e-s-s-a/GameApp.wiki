@@ -2,13 +2,15 @@
 
 Group work: 
 
-https://drive.google.com/file/d/14Ios1yhX2NJcS-vHBclPZQ5cmDwwmwpy/view?usp=sharing 
+https://docs.google.com/document/d/1yfOFVs96vBQBl3IXCRLtaaPZgPl7iyCUZcHdW3vtZsM/edit?usp=sharing
 
 Vanessa
   * Concept Summary
   * Audience/Customer
   * Background
   * Application Cost and Projected success
+
+Nick
   * Interface Mockups
   * Design - Use Case Diagram
   * Design - Detailed Design
