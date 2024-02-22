@@ -2,7 +2,7 @@
 
 Group work: 
 
-file:///Users/Vane/Downloads/Exercise%203_%20Design%20Document.pdf 
+https://drive.google.com/file/d/14Ios1yhX2NJcS-vHBclPZQ5cmDwwmwpy/view?usp=sharing 
 
 Vanessa
   * Concept Summary
