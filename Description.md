@@ -10,8 +10,6 @@ Vanessa
   * Background
   * Application Cost and Projected success
   * Interface Mockups
-
-Nick
   * Design - Use Case Diagram
   * Design - Detailed Design
 
