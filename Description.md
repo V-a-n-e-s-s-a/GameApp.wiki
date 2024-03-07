@@ -8,11 +8,11 @@ Vanessa
   * Concept Summary
   * Audience/Customer
   * Background
-  * Application Cost and Projected success
   * Interface Mockups
   * Design - Use Case Diagram
 
 Nick
+  * Application Cost and Projected success
   * Design - Detailed Design
 
 Noor
