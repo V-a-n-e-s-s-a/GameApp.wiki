@@ -11,6 +11,8 @@ Vanessa
   * Application Cost and Projected success
   * Interface Mockups
   * Design - Use Case Diagram
+
+Nick
   * Design - Detailed Design
 
 Noor
