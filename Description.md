@@ -2,7 +2,7 @@
 
 Group work: 
 
-https://docs.google.com/document/d/1yfOFVs96vBQBl3IXCRLtaaPZgPl7iyCUZcHdW3vtZsM/edit?usp=sharing
+https://drive.google.com/file/d/14Ios1yhX2NJcS-vHBclPZQ5cmDwwmwpy/view?usp=sharing
 
 Vanessa
   * Concept Summary
