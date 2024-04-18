@@ -2,8 +2,6 @@
 
 Group work: 
 
-https://drive.google.com/file/d/14Ios1yhX2NJcS-vHBclPZQ5cmDwwmwpy/view?usp=sharing
-
 Vanessa
   * Concept Summary
   * Audience/Customer
